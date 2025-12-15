@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://bwv5wyauk6nry"]
+
+[ext_resource type="PackedScene" uid="uid://p4o2c0w6533w" path="res://Scenes/player.tscn" id="1_lvoya"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lvoya"]
+size = Vector2(261, 20)
+
+[node name="Beach" type="Node2D"]
+
+[node name="Player" parent="." instance=ExtResource("1_lvoya")]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(0.5, 13)
+shape = SubResource("RectangleShape2D_lvoya")
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D"]
+offset_left = -130.0
+offset_top = 3.0
+offset_right = 131.0
+offset_bottom = 23.0

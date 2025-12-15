@@ -1,0 +1,42 @@
+[gd_resource type="SpriteFrames" load_steps=5 format=3 uid="uid://c4y27rrldmbcr"]
+
+[ext_resource type="Texture2D" uid="uid://ccogsnfrryync" path="res://Assets/Projectiles.png" id="1_6u4qx"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5afwr"]
+atlas = ExtResource("1_6u4qx")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jv7c3"]
+atlas = ExtResource("1_6u4qx")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rmgyi"]
+atlas = ExtResource("1_6u4qx")
+region = Rect2(0, 32, 32, 32)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5afwr")
+}],
+"loop": true,
+"name": &"Bazooka_Rocket_Frame",
+"speed": 12.5
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jv7c3")
+}],
+"loop": true,
+"name": &"Bullet_Frame",
+"speed": 12.5
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rmgyi")
+}],
+"loop": true,
+"name": &"Vomit_Ball_Frame",
+"speed": 12.5
+}]

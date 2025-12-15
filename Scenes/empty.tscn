@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cl5tbuas8yprv"]
+
+[ext_resource type="Script" uid="uid://dprmefeqmkhy4" path="res://Scenes/XmlImporter.cs" id="1_g30fi"]
+
+[node name="Empty" type="Node2D"]
+script = ExtResource("1_g30fi")

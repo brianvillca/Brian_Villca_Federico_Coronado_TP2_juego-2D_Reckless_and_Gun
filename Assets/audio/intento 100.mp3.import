@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bqbam1bg8225e"
+path="res://.godot/imported/intento 100.mp3-ea27aca8e8eed4910038a0006d32a1c1.mp3str"
+
+[deps]
+
+source_file="res://Assets/audio/intento 100.mp3"
+dest_files=["res://.godot/imported/intento 100.mp3-ea27aca8e8eed4910038a0006d32a1c1.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
